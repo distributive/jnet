@@ -670,7 +670,7 @@ game_spec-count = 有 {$cnt} 個觀戰者
 
 game_spec-view = 觀戰者視角
 
-game_special-mu-count = {$available} 個{$mu-type}記憶體中已使用 {$unused} 個 
+game_special-mu-count = {$available} 個{$mu-type}記憶體中已使用 {$unused} 個
 
 game_stack = 儲存棧
 
@@ -710,7 +710,7 @@ game_unknown-phase = Unknown phase
 
 game_unmute = 觀戰者解除靜音
 
-game_win-claimed = {$winner} ({$side}) 在第{$turn}回合因宣告勝利而獲勝。 
+game_win-claimed = {$winner} ({$side}) 在第{$turn}回合因宣告勝利而獲勝。
 
 game_win-conceded = {$winner} ({$side}) 在第{$turn}回合因對手投降而獲勝。
 
@@ -1293,15 +1293,19 @@ pronouns = {$pronoun ->
     [faefaer] Fae/Faer
     [he] He/him
     [heit] He/it
+    [ithe] It/he
     [heshe] He/She/they
     [hethey] He/they
+    [theyhe] They/he
     [it] It
     [myodb] Prefer not to say
     [ne] Ne/nem
     *[none] Unspecified
     [she] She/her
     [sheit] She/it
+    [itshe] It/she
     [shethey] She/they
+    [theyshe] They/she
     [they] They/them
     [ve] Ve/ver
     [xe] Xe/xem

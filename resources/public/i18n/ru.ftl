@@ -24,7 +24,7 @@ about_founder-attribution = Основатель, первое время зан
 
 about_game-engine = Движок игры:
 
-about_high-res-images = Сканы карт FFG высокого разрешения. 
+about_high-res-images = Сканы карт FFG высокого разрешения.
 
 about_maintainer-attribution = Сопроводитель проекта, основной разработчик.
 
@@ -1468,16 +1468,20 @@ pronouns = {$pronoun ->
     [faefaer] Fae/faer
     [he] Он/его
     [heit] Он/оно
+    [ithe] Оно/он
     [heshe] Он/она/они
     [heshe2] Он/она
     [hethey] Он/они
+    [theyhe] Они/он
     [it] Оно
     [myodb] Не хочу указывать
     [ne] Ne/nem
     *[none] Не указаны
     [she] Она/её
     [sheit] Она/оно
+    [itshe] Оно/она
     [shethey] Она/они
+    [theyshe] Они/она
     [they] Они/их
     [ve] Ve/ver
     [xe] Xe/xem

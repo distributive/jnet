@@ -612,15 +612,19 @@ pronouns = {$pronoun ->
     [faefaer] undefined
     [he] Ehay/imhay
     [heit] undefined
+    [ithe] undefined
     [heshe] undefined
     [hethey] Ehay/eythay
+    [theyhe] Eythay/ehay
     [it] Ityay
     [myodb] Eferpray otnay otay aysay
     [ne] Enay/emnay
     *[none] Unspecifiedyay
     [she] Eshay/erhay
     [sheit] undefined
+    [itshe] undefined
     [shethey] Eshay/eythay
+    [theyshe] Eythay/eshay
     [they] Eythay/emthay
     [ve] Evay/ervay
     [xe] Exay/emxay

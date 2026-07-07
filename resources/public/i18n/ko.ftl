@@ -513,15 +513,19 @@ pronouns = {$pronoun ->
     [faefaer] undefined
     [he] He/him
     [heit] undefined
+    [ithe] undefined
     [heshe] undefined
     [hethey] He/they
+    [theyhe] They/he
     [it] It
     [myodb] 부르지 않는걸 선호함
     [ne] Ne/nem
     *[none] 미정
     [she] She/her
     [sheit] undefined
+    [itshe] undefined
     [shethey] She/they
+    [theyshe] They/she
     [they] They/them
     [ve] Ve/ver
     [xe] Xe/xem

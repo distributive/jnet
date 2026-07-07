@@ -600,15 +600,19 @@ pronouns = {$pronoun ->
     [faefaer] undefined
     [he] Ele/Dele
     [heit] undefined
+    [ithe] undefined
     [heshe] undefined
     [hethey] Ele/Delu
+    [theyhe] Delu/Ele
     [it] Elx
     [myodb] Prefiro não especificar
     [ne] Ne/nem
     *[none] Não especificado
     [she] Ela/Dela
     [sheit] undefined
+    [itshe] undefined
     [shethey] Ela/Delu
+    [theyshe] Delu/Ela
     [they] Elu/Delu
     [ve] Ve/ver
     [xe] Xe/xem

@@ -552,15 +552,19 @@ pronouns = {$pronoun ->
     [faefaer] undefined
     [he] on/jego
     [heit] undefined
+    [ithe] undefined
     [heshe] undefined
     [hethey] on/ich
+    [theyhe] ich/on
     [it] ono
     [myodb] bez szczegółów
     [ne] ne/nem
     [none] nieokreślone
     [she] ona/jej
     [sheit] undefined
+    [itshe] undefined
     [shethey] ona/ich
+    [theyshe] ich/ona
     [they] oni/ich
     [ve] ve/ver
     [xe] xe/xem

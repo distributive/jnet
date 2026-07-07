@@ -20,8 +20,8 @@
   #{"en" "es" "de" "ca" "it" "fr" "ja" "ko" "pl" "pt" "ru" "zh-simp" "zh-trad"})
 
 (def valid-pronouns
-  #{"none" "any" "myodb" "blank" "they" "she" "sheit" "shethey"
-    "he" "heit" "hethey" "heshe" "heshe2" "it" "faefaer" "ne" "ve" "ey"
+  #{"none" "any" "myodb" "blank" "they" "she" "sheit" "itshe" "shethey" "theyshe"
+    "he" "heit" "ithe" "hethey" "theyhe" "heshe" "heshe2" "it" "faefaer" "ne" "ve" "ey"
     "zehir" "zezir" "xe" "xi"})
 
 (def valid-stats-options #{"always" "competitive" "none"})

@@ -1382,16 +1382,20 @@ pronouns = {$pronoun ->
     [faefaer] Fae/Faer
     [he] He/him
     [heit] He/it
+    [ithe] It/he
     [heshe] He/She/they
     [heshe2] He/She
     [hethey] He/they
+    [theyhe] They/he
     [it] It
     [myodb] Prefer not to say
     [ne] Ne/nem
     *[none] Unspecified
     [she] She/her
     [sheit] She/it
+    [itshe] It/she
     [shethey] She/they
+    [theyshe] They/she
     [they] They/them
     [ve] Ve/ver
     [xe] Xe/xem

@@ -1354,15 +1354,19 @@ pronouns = {$pronoun ->
     [faefaer] Fae/Faer
     [he] Lui
     [heit] Lui/esso
+    [ithe] Esso/lui
     [heshe] Lui/Lei/loro
     [hethey] Lui/loro
+    [theyhe] Loro/lui
     [it] Esso
     [myodb] Preferisco non specificare
     [ne] Ne/nem
     *[none] Non specificato
     [she] Lei
     [sheit] Lei/esso
+    [itshe] Esso/lei
     [shethey] Lei/loro
+    [theyshe] Esso/lei
     [they] Loro
     [ve] Ve/ver
     [xe] Xe/xem
